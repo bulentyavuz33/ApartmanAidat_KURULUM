@@ -1,0 +1,67 @@
+===============================================================
+   APARTMAN AIDAT TAKIP SISTEMI - HIZLI KURULUM
+   Bulent YAVUZ - Financial Software Engineer
+===============================================================
+
+
+  TEK ADIMDA KURULUM:
+
+  +------------------------------------------------+
+  |                                                |
+  |    "KUR.bat" dosyasina CIFT TIKLA              |
+  |                                                |
+  +------------------------------------------------+
+
+
+  Sihirbaz her seyi otomatik yapacak:
+
+    1) .NET SDK kontrolu (yoksa indirip kuruyor)
+    2) Programi derliyor
+    3) Kalici klasore yerlestiriyor
+    4) Masaustune kisayol koyuyor
+    5) Programi aciyor
+
+  Toplam sure: 3-5 dakika
+  Sonraki acilislar 1 saniye (masaustu kisayolundan).
+
+
+===============================================================
+  ONEMLI BILGILER
+===============================================================
+
+  Program nereye kuruluyor:
+    C:\Users\[KULLANICI]\AppData\Local\ApartmanAidat\
+
+  Veriler nereye kaydediliyor:
+    C:\Users\[KULLANICI]\Documents\ApartmanAidat\
+       - apartman.db        (TUM VERILER BURADA)
+       - fotograflar\
+       - faturalar\
+
+  Yedek alma:
+    Documents\ApartmanAidat klasorunu kopyala, yeter.
+
+  Baska bilgisayara tasima:
+    1. Yeni PC'de KUR.bat calistir
+    2. Eski Documents\ApartmanAidat klasorunu kopyala
+
+
+===============================================================
+  SORUN COZME
+===============================================================
+
+  - "KUR.bat calismiyor"
+    -> Sag tik -> "Yonetici olarak calistir"
+
+  - "Antivirus uyari veriyor"
+    -> Windows Defender bilinmiyor yazilimlara uyari verir.
+       "Yine de calistir" diye gecin.
+
+  - "Yazilar ic ice gozukuyor"
+    -> Masaustundeki kisayola sag tik -> Ozellikler
+       -> Uyumluluk -> "Yuksek DPI ayarlarini degistir"
+       -> "Yuksek DPI olceklendirme davranisini gecersiz kil"
+       isaretle -> "Sistem" sec -> Tamam.
+
+
+===============================================================

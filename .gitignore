@@ -1,0 +1,54 @@
+﻿# --- BY5 GitHub Proje: yuklenmeyecek dosyalar ---
+# Derleme ciktilari
+bin/
+obj/
+build/
+dist/
+out/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.apk
+*.aab
+*.msi
+# Bagimliliklar / onbellek
+node_modules/
+packages/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.gradle/
+.vs/
+.idea/
+*.user
+*.suo
+__pycache__/
+# Gizli bilgiler (asla yuklenmemeli)
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+*.pfx
+*.p12
+*.pem
+*.key
+appsettings.*.local.json
+secrets.json
+# Veritabani ve buyuk dosyalar
+*.bak
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.zip
+*.rar
+*.7z
+# Sistem
+Thumbs.db
+desktop.ini
+.DS_Store
