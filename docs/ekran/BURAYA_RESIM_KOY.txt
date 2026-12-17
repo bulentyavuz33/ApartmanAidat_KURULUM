@@ -1,0 +1,4 @@
+Programin ekran goruntulerini (PNG veya JPG) bu klasore koy.
+Ornek adlar: 1-panel.png, 2-aidatlar.png, 3-rapor.png
+"Tanitim Ekle.cmd" tekrar calistirildiginda README'ye kendiliginden eklenir.
+Ekran goruntusu almak icin: Windows + Shift + S
